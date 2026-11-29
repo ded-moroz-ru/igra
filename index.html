@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Первая неделя — глава 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<div id="game">
+  <div id="bg"></div><div id="bg2"></div><div id="vig"></div>
+  <div id="stage"></div>
+  <div id="choices"></div>
+  <div id="dlg" class="hide"><div id="who"></div><div id="txt"></div><div id="arrow">▼</div></div>
+  <div id="bar" class="hide">
+    <button id="bLog">Лог</button><button id="bSave">Сохранить</button><button id="bLoad">Загрузить</button>
+  </div>
+  <div id="logp" class="hide"></div>
+  <div id="title">
+    <h1>Первая неделя</h1>
+    <p>Глава 1 · версия 2 · Ярик, Кира, Илья, Леша, Андрей</p>
+    <input id="name" maxlength="16" placeholder="Как тебя зовут?" aria-label="Имя героя">
+    <button class="btn" id="bNew">Новая игра</button>
+    <button class="btn" id="bCont">Продолжить</button>
+  </div>
+</div>
+<script src="story.js?v=2"></script>
+<script src="game.js?v=2"></script>
+</body>
+</html>
